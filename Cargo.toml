@@ -1,0 +1,10 @@
+[package]
+name = "rust-vs-rattle"
+version = "0.1.0"
+edition = "2021"
+license = "MIT"
+description = "One token bug, shown to Rust's compiler, ordinary tests, and the Kani verifier."
+publish = false
+
+[lints.rust]
+unexpected_cfgs = { level = "warn", check-cfg = ["cfg(kani)"] }
